@@ -42,6 +42,7 @@ Settings used for the prototype on a Formbot Marathon (PLA, 0.4 mm nozzle):
 - 5 mm brim
 - Nozzle 200 °C, bed 60 °C
 - About 9.5 h and 122 g of PLA
+- Part volume 130 cm³ (161 g if it were printed 100 % solid)
 
 ## Assembly
 
@@ -58,7 +59,7 @@ Settings used for the prototype on a Formbot Marathon (PLA, 0.4 mm nozzle):
 | File | What it is |
 |------|-----------|
 | `HDMI5_V1.2_Case_A_v9.stl` | Ready to slice |
-| `HDMI5_V1.2_Case_A_v9.step` | Solid model for CAD (one body, mm) |
+| `HDMI5_V1.2_Case_A_v9.step` | Model for CAD (mm). It was converted from a mesh, so the round areas are faceted. SolidWorks 2026 imports it as surfaces, not a solid, so mass shows 0. |
 | `HDMI5_V1.2_case_v9.scad` | Parametric OpenSCAD source. It needs Formbot's original Case A STL in the same folder (from Formbot's `2__Formbot_MODs/22__BTT_HDMI5` mod files). |
 | `v9_flex_relief_section.png` | Section view of the flex cable relief |
 
